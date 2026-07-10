@@ -1,0 +1,182 @@
+2026-07-09 17:30:06,684 | INFO | GET /datasets API called
+2026-07-09 17:30:06,685 | INFO | GET /datasets called
+2026-07-09 17:32:11,150 | INFO | GET /datasets API called
+2026-07-09 17:32:11,150 | INFO | GET /datasets called
+2026-07-09 17:32:20,102 | INFO | GET /datasets API called
+2026-07-09 17:32:20,102 | INFO | GET /datasets called
+2026-07-09 17:35:47,692 | INFO | GET /datasets API called
+2026-07-09 17:35:47,693 | INFO | GET /datasets called
+2026-07-09 17:36:05,098 | INFO | GET Dataset : DS001
+2026-07-09 17:36:05,098 | INFO | GET dataset by ID : DS001
+2026-07-09 17:36:13,565 | INFO | GET /datasets API called
+2026-07-09 17:36:13,566 | INFO | GET /datasets called
+2026-07-09 17:36:34,483 | INFO | SEARCH API called
+2026-07-09 17:36:34,483 | INFO | Searching datasets : DS001
+2026-07-09 17:36:37,009 | INFO | SEARCH API called
+2026-07-09 17:36:37,010 | INFO | Searching datasets : DS001
+2026-07-09 17:36:44,082 | INFO | SEARCH API called
+2026-07-09 17:36:44,082 | INFO | Searching datasets : agricultutre
+2026-07-09 17:36:50,250 | INFO | SEARCH API called
+2026-07-09 17:36:50,250 | INFO | Searching datasets : health
+2026-07-09 17:37:19,622 | INFO | GET /datasets API called
+2026-07-09 17:37:19,622 | INFO | GET /datasets called
+2026-07-09 17:41:49,765 | INFO | GET /datasets API called
+2026-07-09 17:41:49,765 | INFO | GET /datasets called
+2026-07-09 17:41:51,094 | INFO | GET /datasets API called
+2026-07-09 17:41:51,095 | INFO | GET /datasets called
+2026-07-09 17:44:54,070 | INFO | GET /datasets API called
+2026-07-09 17:44:54,070 | INFO | GET /datasets called
+2026-07-09 17:44:55,579 | INFO | GET /datasets API called
+2026-07-09 17:44:55,581 | INFO | GET /datasets called
+2026-07-09 17:45:06,055 | INFO | GET /datasets API called
+2026-07-09 17:45:06,055 | INFO | GET /datasets called
+2026-07-09 17:45:07,240 | INFO | GET /datasets API called
+2026-07-09 17:45:07,240 | INFO | GET /datasets called
+2026-07-09 17:45:59,396 | INFO | GET /datasets API called
+2026-07-09 17:45:59,397 | INFO | GET /datasets called
+2026-07-10 09:47:01,974 | INFO | GET /datasets API called
+2026-07-10 09:47:01,975 | INFO | GET /datasets called
+2026-07-10 10:34:32,303 | INFO | GET /datasets API called
+2026-07-10 10:34:32,304 | INFO | GET /datasets called
+2026-07-10 10:47:42,302 | INFO | GET /datasets API called
+2026-07-10 10:47:42,302 | INFO | GET /datasets called
+2026-07-10 10:48:17,430 | INFO | GET /datasets API called
+2026-07-10 10:48:17,430 | INFO | GET /datasets called
+2026-07-10 10:48:55,489 | INFO | GET /datasets API called
+2026-07-10 10:48:55,490 | INFO | GET /datasets called
+2026-07-10 10:49:06,745 | INFO | GET /datasets API called
+2026-07-10 10:49:06,745 | INFO | GET /datasets called
+2026-07-10 10:49:24,679 | INFO | GET /datasets API called
+2026-07-10 10:49:24,679 | INFO | GET /datasets called
+2026-07-10 10:51:37,335 | INFO | GET /datasets API called
+2026-07-10 10:51:37,336 | INFO | GET /datasets called
+2026-07-10 10:52:20,766 | INFO | GET /datasets API called
+2026-07-10 10:52:20,766 | INFO | GET /datasets called
+2026-07-10 10:52:45,028 | INFO | GET /datasets API called
+2026-07-10 10:52:45,028 | INFO | GET /datasets called
+2026-07-10 10:52:57,885 | INFO | GET /datasets API called
+2026-07-10 10:52:57,885 | INFO | GET /datasets called
+2026-07-10 10:58:18,273 | INFO | GET /datasets API called
+2026-07-10 10:58:18,273 | INFO | GET /datasets called
+2026-07-10 10:58:22,544 | INFO | GET /datasets API called
+2026-07-10 10:58:22,544 | INFO | GET /datasets called
+2026-07-10 10:58:29,891 | INFO | GET /datasets API called
+2026-07-10 10:58:29,891 | INFO | GET /datasets called
+2026-07-10 11:02:27,585 | INFO | GET /datasets API called
+2026-07-10 11:02:27,586 | INFO | GET /datasets called
+2026-07-10 11:02:44,778 | INFO | GET /datasets API called
+2026-07-10 11:02:44,778 | INFO | GET /datasets called
+2026-07-10 11:12:38,195 | INFO | GET Dataset : Health
+2026-07-10 11:12:38,196 | INFO | GET dataset by ID : Health
+2026-07-10 11:12:40,385 | INFO | GET Dataset : Health
+2026-07-10 11:12:40,385 | INFO | GET dataset by ID : Health
+2026-07-10 11:12:41,826 | INFO | GET Dataset : Health
+2026-07-10 11:12:41,827 | INFO | GET dataset by ID : Health
+2026-07-10 11:12:50,996 | INFO | GET Dataset : DS001
+2026-07-10 11:12:50,996 | INFO | GET dataset by ID : DS001
+2026-07-10 11:17:30,665 | INFO | GET Dataset : DS002
+2026-07-10 11:17:30,666 | INFO | GET dataset by ID : DS002
+2026-07-10 11:18:29,290 | INFO | SEARCH API called
+2026-07-10 11:18:29,290 | INFO | Searching datasets : Health
+2026-07-10 11:21:34,001 | INFO | SEARCH API called
+2026-07-10 11:21:34,001 | INFO | Searching datasets : DS002
+2026-07-10 11:21:36,093 | INFO | SEARCH API called
+2026-07-10 11:21:36,093 | INFO | Searching datasets : DS002
+2026-07-10 11:21:37,865 | INFO | SEARCH API called
+2026-07-10 11:21:37,866 | INFO | Searching datasets : DS002
+2026-07-10 11:21:47,139 | INFO | SEARCH API called
+2026-07-10 11:21:47,139 | INFO | Searching datasets : Health
+2026-07-10 11:23:49,154 | INFO | GET /datasets API called
+2026-07-10 11:23:49,154 | INFO | GET /datasets called
+2026-07-10 12:09:10,784 | INFO | GET /datasets API called
+2026-07-10 12:09:10,784 | INFO | GET /datasets called
+2026-07-10 12:13:21,999 | INFO | GET /datasets API called
+2026-07-10 12:13:22,000 | INFO | GET /datasets called
+2026-07-10 12:13:47,816 | INFO | GET /datasets API called
+2026-07-10 12:13:47,816 | INFO | GET /datasets called
+2026-07-10 12:14:00,468 | INFO | GET /datasets API called
+2026-07-10 12:14:00,468 | INFO | GET /datasets called
+2026-07-10 12:14:04,085 | INFO | GET /datasets API called
+2026-07-10 12:14:04,085 | INFO | GET /datasets called
+2026-07-10 12:16:50,585 | INFO | GET /datasets API called
+2026-07-10 12:16:50,585 | INFO | GET /datasets called
+2026-07-10 12:21:11,995 | INFO | GET /datasets API called
+2026-07-10 12:21:11,995 | INFO | GET /datasets called
+2026-07-10 12:21:20,292 | INFO | GET /datasets API called
+2026-07-10 12:21:20,292 | INFO | GET /datasets called
+2026-07-10 13:11:31,649 | INFO | GET /datasets API called
+2026-07-10 13:11:31,650 | INFO | GET /datasets called
+2026-07-10 13:11:46,545 | INFO | GET /datasets API called
+2026-07-10 13:11:46,545 | INFO | GET /datasets called
+2026-07-10 13:12:32,676 | INFO | GET /datasets API called
+2026-07-10 13:12:32,676 | INFO | GET /datasets called
+2026-07-10 13:13:35,537 | INFO | GET /datasets API called
+2026-07-10 13:13:35,537 | INFO | GET /datasets called
+2026-07-10 13:14:01,781 | INFO | GET /datasets API called
+2026-07-10 13:14:01,781 | INFO | GET /datasets called
+2026-07-10 13:30:24,234 | INFO | GET /datasets API called
+2026-07-10 13:30:24,235 | INFO | GET /datasets called
+2026-07-10 13:31:36,111 | INFO | GET /datasets API called
+2026-07-10 13:31:36,112 | INFO | GET /datasets called
+2026-07-10 13:31:48,361 | INFO | GET /datasets API called
+2026-07-10 13:31:48,361 | INFO | GET /datasets called
+2026-07-10 13:32:48,550 | INFO | GET /datasets API called
+2026-07-10 13:32:48,550 | INFO | GET /datasets called
+2026-07-10 13:37:27,225 | INFO | GET Dataset : DS005
+2026-07-10 13:37:27,225 | INFO | GET dataset by ID : DS005
+2026-07-10 13:38:36,046 | INFO | SEARCH API called
+2026-07-10 13:38:36,046 | INFO | Searching datasets : tourism
+2026-07-10 13:39:10,318 | INFO | GET /datasets API called
+2026-07-10 13:39:10,319 | INFO | GET /datasets called
+2026-07-10 13:39:16,519 | INFO | GET /datasets API called
+2026-07-10 13:39:16,519 | INFO | GET /datasets called
+2026-07-10 14:33:39,405 | INFO | GET /datasets API called
+2026-07-10 14:33:39,405 | INFO | GET /datasets called
+2026-07-10 14:35:19,306 | INFO | GET /datasets API called
+2026-07-10 14:35:19,306 | INFO | GET /datasets called
+2026-07-10 14:36:00,303 | INFO | GET /datasets API called
+2026-07-10 14:36:00,304 | INFO | GET /datasets called
+2026-07-10 14:36:03,658 | INFO | GET /datasets API called
+2026-07-10 14:36:03,658 | INFO | GET /datasets called
+2026-07-10 14:38:46,113 | INFO | GET Dataset : DS006
+2026-07-10 14:38:46,113 | INFO | GET dataset by ID : DS006
+2026-07-10 14:39:35,228 | INFO | SEARCH API called
+2026-07-10 14:39:35,228 | INFO | Searching datasets : education
+2026-07-10 14:40:24,339 | INFO | GET /datasets API called
+2026-07-10 14:40:24,339 | INFO | GET /datasets called
+2026-07-10 14:40:33,440 | INFO | GET /datasets API called
+2026-07-10 14:40:33,440 | INFO | GET /datasets called
+2026-07-10 14:40:40,144 | INFO | GET /datasets API called
+2026-07-10 14:40:40,144 | INFO | GET /datasets called
+2026-07-10 15:21:35,544 | INFO | GET /datasets API called
+2026-07-10 15:21:35,544 | INFO | GET /datasets called
+2026-07-10 15:43:33,174 | INFO | GET /datasets API called
+2026-07-10 15:43:33,175 | INFO | GET /datasets called
+2026-07-10 15:44:13,042 | INFO | GET /datasets API called
+2026-07-10 15:44:13,042 | INFO | GET /datasets called
+2026-07-10 15:44:21,745 | INFO | GET /datasets API called
+2026-07-10 15:44:21,745 | INFO | GET /datasets called
+2026-07-10 15:45:27,323 | INFO | GET Dataset : DS005
+2026-07-10 15:45:27,323 | INFO | GET dataset by ID : DS005
+2026-07-10 15:45:55,494 | INFO | GET /datasets API called
+2026-07-10 15:45:55,494 | INFO | GET /datasets called
+2026-07-10 15:57:04,465 | INFO | GET /datasets API called
+2026-07-10 15:57:04,465 | INFO | GET /datasets called
+2026-07-10 16:13:09,237 | INFO | GET /datasets API called
+2026-07-10 16:13:09,237 | INFO | GET /datasets called
+2026-07-10 16:13:11,245 | INFO | GET /datasets API called
+2026-07-10 16:13:11,245 | INFO | GET /datasets called
+2026-07-10 16:17:17,306 | INFO | GET /datasets API called
+2026-07-10 16:17:17,307 | INFO | GET /datasets called
+2026-07-10 16:20:07,241 | INFO | GET /datasets API called
+2026-07-10 16:20:07,241 | INFO | GET /datasets called
+2026-07-10 16:20:10,155 | INFO | GET /datasets API called
+2026-07-10 16:20:10,156 | INFO | GET /datasets called
+2026-07-10 16:20:11,903 | INFO | GET /datasets API called
+2026-07-10 16:20:11,904 | INFO | GET /datasets called
+2026-07-10 16:20:13,193 | INFO | GET /datasets API called
+2026-07-10 16:20:13,193 | INFO | GET /datasets called
+2026-07-10 16:20:21,712 | INFO | GET /datasets API called
+2026-07-10 16:20:21,712 | INFO | GET /datasets called
+2026-07-10 16:20:24,683 | INFO | GET /datasets API called
+2026-07-10 16:20:24,683 | INFO | GET /datasets called
