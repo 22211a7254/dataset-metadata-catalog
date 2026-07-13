@@ -1,6 +1,7 @@
 from flask import Flask, jsonify
 from routes import dataset_routes
 from logger import app_logger, error_logger
+import os
 
 app = Flask(__name__)
 
@@ -51,8 +52,15 @@ def internal_server_error(error):
 
 # Start Flask Server
 
+
 if __name__ == "__main__":
 
     app_logger.info("Flask Server Started.")
 
-    app.run(debug=True)
+    port = int(os.environ.get("PORT", 5000))
+
+    app.run(
+        host="0.0.0.0",
+        port=port,
+        debug=False
+    )
