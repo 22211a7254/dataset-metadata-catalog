@@ -1,6 +1,6 @@
 import streamlit as st
 import requests
-from config import BASE_URL
+from config import BASE_URL, LAYOUT
 
 API_URL = f"{BASE_URL}/datasets"
 
