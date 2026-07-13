@@ -1,6 +1,6 @@
 import streamlit as st
 import requests
-from config import BASE_URL, LAYOUT
+from config import BASE_URL 
 
 st.set_page_config(
     page_title="Edit Dataset",

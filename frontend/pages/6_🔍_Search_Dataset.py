@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 import pandas as pd
-from config import BASE_URL, LAYOUT
+from config import BASE_URL 
 
 # -----------------------------------
 # Page Configuration

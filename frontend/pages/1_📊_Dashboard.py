@@ -4,7 +4,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from datetime import datetime
 
-from config import BASE_URL, LAYOUT
+from config import BASE_URL
+
 
 # --------------------------------
 # Page Configuration
