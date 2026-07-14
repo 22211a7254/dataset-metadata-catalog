@@ -1,1 +1,5 @@
 2026-07-13 09:51:38,402 | ERROR | 404 Error : 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-07-13 17:54:34,949 | ERROR | SQLite Error : UNIQUE constraint failed: datasets.Dataset ID
+2026-07-14 09:37:51,163 | ERROR | SQLite Error : UNIQUE constraint failed: datasets.Dataset ID
+2026-07-14 09:39:57,883 | ERROR | SQLite Error : UNIQUE constraint failed: datasets.Dataset ID
+2026-07-14 09:40:31,687 | ERROR | 404 Error : 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.

@@ -225,3 +225,84 @@ def search_dataset(keyword):
     finally:
         if connection:
             connection.close()
+            
+# ==========================
+# INCREMENT VIEW COUNT
+# ==========================
+def increment_view_count(dataset_id):
+
+    connection = None
+
+    try:
+
+        connection = get_db_connection()
+        cursor = connection.cursor()
+
+        cursor.execute(
+            '''
+            UPDATE datasets
+            SET "View Count" = "View Count" + 1
+            WHERE "Dataset ID" = ?
+            ''',
+            (dataset_id,)
+        )
+
+        connection.commit()
+
+        database_logger.info(
+            f"View count updated for {dataset_id}"
+        )
+
+        return {"message": "View count updated successfully"}
+
+    except Exception as e:
+
+        error_logger.error(f"View Count Error : {e}")
+
+        return {"error": str(e)}
+
+    finally:
+
+        if connection:
+            connection.close()
+
+
+# ==========================
+# INCREMENT DOWNLOAD COUNT
+# ==========================
+def increment_download_count(dataset_id):
+
+    connection = None
+
+    try:
+
+        connection = get_db_connection()
+        cursor = connection.cursor()
+
+        cursor.execute(
+            '''
+            UPDATE datasets
+            SET "Download Count" = "Download Count" + 1
+            WHERE "Dataset ID" = ?
+            ''',
+            (dataset_id,)
+        )
+
+        connection.commit()
+
+        database_logger.info(
+            f"Download count updated for {dataset_id}"
+        )
+
+        return {"message": "Download count updated successfully"}
+
+    except Exception as e:
+
+        error_logger.error(f"Download Count Error : {e}")
+
+        return {"error": str(e)}
+
+    finally:
+
+        if connection:
+            connection.close()

@@ -1,7 +1,7 @@
-DROP TABLE IF EXISTS datasets;
+CREATE TABLE IF NOT EXISTS datasets (
 
-CREATE TABLE datasets (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
+
     "Dataset ID" TEXT UNIQUE NOT NULL,
     "Dataset Title" TEXT NOT NULL,
     "Description" TEXT,
@@ -20,5 +20,9 @@ CREATE TABLE datasets (
     "File Type" TEXT,
     "Rows" INTEGER,
     "Columns" INTEGER,
-    "Dataset URL" TEXT
+    "Dataset URL" TEXT,
+
+    "View Count" INTEGER DEFAULT 0,
+    "Download Count" INTEGER DEFAULT 0
+
 );

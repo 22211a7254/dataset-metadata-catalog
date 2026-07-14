@@ -1,0 +1,29 @@
+services:
+
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+
+    container_name: dataset-backend
+
+    ports:
+      - "5000:5000"
+
+    volumes:
+      - ../database:/app/database
+      - ../logs:/app/logs
+
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: frontend/Dockerfile
+
+    container_name: dataset-frontend
+
+    ports:
+      - "8501:8501"
+
+    depends_on:
+      - backend

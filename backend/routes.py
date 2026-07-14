@@ -6,7 +6,9 @@ from services import (
     add_dataset,
     update_dataset,
     delete_dataset,
-    search_dataset
+    search_dataset,
+    increment_view_count,
+    increment_download_count
 )
 
 from logger import api_logger, error_logger
@@ -149,3 +151,62 @@ def search():
     except Exception as e:
         error_logger.error(f"SEARCH Error : {e}")
         return jsonify({"error": str(e)}), 500
+    
+# ==========================
+# UPDATE VIEW COUNT
+# ==========================
+@dataset_routes.route(
+    "/datasets/<dataset_id>/view",
+    methods=["PUT"]
+)
+def update_view_count(dataset_id):
+
+    api_logger.info(
+        f"UPDATE VIEW COUNT : {dataset_id}"
+    )
+
+    try:
+
+        result = increment_view_count(dataset_id)
+
+        return jsonify(result), 200
+
+    except Exception as e:
+
+        error_logger.error(
+            f"VIEW COUNT Error : {e}"
+        )
+
+        return jsonify(
+            {"error": str(e)}
+        ), 500
+
+
+# ==========================
+# UPDATE DOWNLOAD COUNT
+# ==========================
+@dataset_routes.route(
+    "/datasets/<dataset_id>/download",
+    methods=["PUT"]
+)
+def update_download_count(dataset_id):
+
+    api_logger.info(
+        f"UPDATE DOWNLOAD COUNT : {dataset_id}"
+    )
+
+    try:
+
+        result = increment_download_count(dataset_id)
+
+        return jsonify(result), 200
+
+    except Exception as e:
+
+        error_logger.error(
+            f"DOWNLOAD COUNT Error : {e}"
+        )
+
+        return jsonify(
+            {"error": str(e)}
+        ), 500

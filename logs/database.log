@@ -89,3 +89,24 @@
 2026-07-13 09:51:38,123 | INFO | Fetched all datasets successfully.
 2026-07-13 09:55:09,752 | INFO | Fetched all datasets successfully.
 2026-07-13 09:55:15,521 | INFO | Fetched all datasets successfully.
+2026-07-13 17:53:31,428 | INFO | Connected to SQLite database.
+2026-07-13 17:53:31,435 | INFO | Database and datasets table created successfully.
+2026-07-13 17:53:31,437 | INFO | Database connection closed.
+2026-07-13 17:54:34,941 | INFO | Connected to database.
+2026-07-13 17:54:34,949 | INFO | Database connection closed.
+2026-07-13 17:57:48,268 | INFO | Connected to SQLite database.
+2026-07-13 17:57:48,269 | INFO | Database and datasets table created successfully.
+2026-07-13 17:57:48,269 | INFO | Database connection closed.
+2026-07-13 18:00:56,465 | INFO | Connected to SQLite database.
+2026-07-13 18:00:56,473 | INFO | Database and datasets table created successfully.
+2026-07-13 18:00:56,473 | INFO | Database connection closed.
+2026-07-13 18:01:07,646 | INFO | Connected to database.
+2026-07-13 18:01:07,656 | INFO | 10 records imported successfully.
+2026-07-13 18:01:07,656 | INFO | Database connection closed.
+2026-07-14 09:37:30,253 | INFO | Connected to SQLite database.
+2026-07-14 09:37:30,276 | INFO | Database and datasets table created successfully.
+2026-07-14 09:37:30,276 | INFO | Database connection closed.
+2026-07-14 09:37:51,152 | INFO | Connected to database.
+2026-07-14 09:37:51,164 | INFO | Database connection closed.
+2026-07-14 09:39:57,875 | INFO | Connected to database.
+2026-07-14 09:39:57,883 | INFO | Database connection closed.
