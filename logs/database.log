@@ -110,3 +110,97 @@
 2026-07-14 09:37:51,164 | INFO | Database connection closed.
 2026-07-14 09:39:57,875 | INFO | Connected to database.
 2026-07-14 09:39:57,883 | INFO | Database connection closed.
+2026-07-14 10:04:09,594 | INFO | Fetched all datasets successfully.
+2026-07-14 10:04:09,632 | INFO | View count updated for DS001
+2026-07-14 10:04:51,996 | INFO | Fetched all datasets successfully.
+2026-07-14 10:04:52,029 | INFO | View count updated for DS002
+2026-07-14 10:05:04,285 | INFO | Fetched all datasets successfully.
+2026-07-14 10:05:04,336 | INFO | View count updated for DS001
+2026-07-14 10:05:16,467 | INFO | Fetched all datasets successfully.
+2026-07-14 10:05:16,508 | INFO | View count updated for DS010
+2026-07-14 10:21:16,676 | INFO | Fetched all datasets successfully.
+2026-07-14 10:21:22,185 | INFO | Fetched all datasets successfully.
+2026-07-14 10:27:19,325 | INFO | Fetched all datasets successfully.
+2026-07-14 10:31:08,787 | INFO | Fetched all datasets successfully.
+2026-07-14 10:31:34,794 | INFO | Fetched all datasets successfully.
+2026-07-14 10:31:46,875 | INFO | Fetched all datasets successfully.
+2026-07-14 10:31:52,342 | INFO | Fetched all datasets successfully.
+2026-07-14 10:31:52,380 | INFO | View count updated for DS001
+2026-07-14 10:31:52,830 | INFO | Fetched all datasets successfully.
+2026-07-14 10:31:52,872 | INFO | View count updated for DS001
+2026-07-14 10:31:59,593 | INFO | Fetched all datasets successfully.
+2026-07-14 10:31:59,632 | INFO | View count updated for DS006
+2026-07-14 10:32:13,700 | INFO | Fetched all datasets successfully.
+2026-07-14 10:32:13,737 | INFO | View count updated for DS006
+2026-07-14 10:32:13,790 | INFO | Download count updated for DS006
+2026-07-14 10:32:16,391 | INFO | Fetched all datasets successfully.
+2026-07-14 10:33:07,777 | INFO | Dataset DS005 fetched.
+2026-07-14 11:05:10,216 | INFO | Search completed for keyword : education
+2026-07-14 11:05:31,441 | INFO | Search completed for keyword : DS001
+2026-07-14 11:05:34,664 | INFO | Search completed for keyword : DS001
+2026-07-14 11:05:43,491 | INFO | Search completed for keyword : DS005
+2026-07-14 11:07:17,983 | INFO | Search completed for keyword : DS005
+2026-07-14 11:07:20,048 | INFO | Search completed for keyword : DS005
+2026-07-14 11:07:33,605 | INFO | Search completed for keyword : DS003
+2026-07-14 11:07:34,820 | INFO | Search completed for keyword : DS003
+2026-07-14 11:07:35,671 | INFO | Search completed for keyword : DS003
+2026-07-14 11:10:07,135 | INFO | Search completed for keyword : DS003
+2026-07-14 11:10:22,355 | INFO | Fetched all datasets successfully.
+2026-07-14 11:10:22,386 | INFO | View count updated for DS001
+2026-07-14 11:19:23,533 | INFO | Fetched all datasets successfully.
+2026-07-14 11:19:23,570 | INFO | View count updated for DS001
+2026-07-14 11:28:32,954 | INFO | Fetched all datasets successfully.
+2026-07-14 11:28:35,862 | INFO | Fetched all datasets successfully.
+2026-07-14 11:28:42,007 | INFO | Fetched all datasets successfully.
+2026-07-14 11:29:49,503 | INFO | Fetched all datasets successfully.
+2026-07-14 11:30:40,910 | INFO | Fetched all datasets successfully.
+2026-07-14 11:30:41,167 | INFO | Fetched all datasets successfully.
+2026-07-14 11:30:41,203 | INFO | View count updated for DS001
+2026-07-14 11:31:12,336 | INFO | Fetched all datasets successfully.
+2026-07-14 11:31:12,381 | INFO | View count updated for DS009
+2026-07-14 11:31:34,237 | INFO | Fetched all datasets successfully.
+2026-07-14 11:31:34,272 | INFO | View count updated for DS010
+2026-07-14 11:31:52,807 | INFO | Fetched all datasets successfully.
+2026-07-14 11:41:20,272 | INFO | New dataset inserted successfully.
+2026-07-14 11:41:29,573 | INFO | Fetched all datasets successfully.
+2026-07-14 11:41:49,230 | INFO | Fetched all datasets successfully.
+2026-07-14 11:44:17,757 | INFO | Fetched all datasets successfully.
+2026-07-14 11:54:47,436 | INFO | Fetched all datasets successfully.
+2026-07-14 11:54:55,002 | INFO | Fetched all datasets successfully.
+2026-07-14 11:58:06,056 | INFO | Fetched all datasets successfully.
+2026-07-14 12:01:36,576 | INFO | Fetched all datasets successfully.
+2026-07-14 12:06:04,767 | INFO | Fetched all datasets successfully.
+2026-07-14 12:06:10,051 | INFO | Fetched all datasets successfully.
+2026-07-14 12:06:10,088 | INFO | View count updated for DS001
+2026-07-14 12:06:40,624 | INFO | Fetched all datasets successfully.
+2026-07-14 12:06:40,651 | INFO | View count updated for DS001
+2026-07-14 12:07:35,301 | INFO | Dataset DS011 fetched.
+2026-07-14 12:15:28,324 | INFO | Fetched all datasets successfully.
+2026-07-14 12:15:28,354 | INFO | View count updated for DS001
+2026-07-14 12:18:17,801 | INFO | Fetched all datasets successfully.
+2026-07-14 12:18:21,495 | INFO | Fetched all datasets successfully.
+2026-07-14 12:18:26,520 | INFO | Fetched all datasets successfully.
+2026-07-14 12:18:26,545 | INFO | View count updated for DS001
+2026-07-14 12:23:59,627 | INFO | New dataset inserted successfully.
+2026-07-14 12:24:07,028 | INFO | Fetched all datasets successfully.
+2026-07-14 12:24:15,467 | INFO | Fetched all datasets successfully.
+2026-07-14 12:24:15,491 | INFO | View count updated for DS001
+2026-07-14 12:24:15,713 | INFO | Fetched all datasets successfully.
+2026-07-14 12:24:15,739 | INFO | View count updated for DS001
+2026-07-14 12:24:16,798 | INFO | Fetched all datasets successfully.
+2026-07-14 12:29:21,772 | INFO | Fetched all datasets successfully.
+2026-07-14 12:33:27,526 | INFO | Fetched all datasets successfully.
+2026-07-14 12:33:30,552 | INFO | Fetched all datasets successfully.
+2026-07-14 12:33:36,206 | INFO | Fetched all datasets successfully.
+2026-07-14 12:33:36,234 | INFO | View count updated for DS001
+2026-07-14 12:33:39,094 | INFO | Fetched all datasets successfully.
+2026-07-14 12:33:57,213 | INFO | Fetched all datasets successfully.
+2026-07-14 12:33:57,242 | INFO | View count updated for DS001
+2026-07-14 12:40:07,138 | INFO | Dataset DS006 fetched.
+2026-07-14 12:40:15,781 | INFO | Dataset DS012 fetched.
+2026-07-14 12:40:35,471 | INFO | Dataset DS012 updated.
+2026-07-14 12:40:35,485 | INFO | Dataset DS012 fetched.
+2026-07-14 12:40:50,628 | INFO | Fetched all datasets successfully.
+2026-07-14 12:50:29,598 | INFO | Fetched all datasets successfully.
+2026-07-14 12:52:31,469 | INFO | Fetched all datasets successfully.
+2026-07-14 12:58:05,172 | INFO | Fetched all datasets successfully.

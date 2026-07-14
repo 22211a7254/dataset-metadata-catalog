@@ -186,3 +186,170 @@
 2026-07-13 09:55:09,747 | INFO | GET /datasets called
 2026-07-13 09:55:15,517 | INFO | GET /datasets API called
 2026-07-13 09:55:15,517 | INFO | GET /datasets called
+2026-07-14 10:04:09,590 | INFO | GET /datasets API called
+2026-07-14 10:04:09,591 | INFO | GET /datasets called
+2026-07-14 10:04:09,616 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 10:04:51,989 | INFO | GET /datasets API called
+2026-07-14 10:04:51,990 | INFO | GET /datasets called
+2026-07-14 10:04:52,012 | INFO | UPDATE VIEW COUNT : DS002
+2026-07-14 10:05:04,279 | INFO | GET /datasets API called
+2026-07-14 10:05:04,279 | INFO | GET /datasets called
+2026-07-14 10:05:04,321 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 10:05:16,459 | INFO | GET /datasets API called
+2026-07-14 10:05:16,459 | INFO | GET /datasets called
+2026-07-14 10:05:16,495 | INFO | UPDATE VIEW COUNT : DS010
+2026-07-14 10:21:16,667 | INFO | GET /datasets API called
+2026-07-14 10:21:16,667 | INFO | GET /datasets called
+2026-07-14 10:21:22,183 | INFO | GET /datasets API called
+2026-07-14 10:21:22,183 | INFO | GET /datasets called
+2026-07-14 10:27:19,321 | INFO | GET /datasets API called
+2026-07-14 10:27:19,322 | INFO | GET /datasets called
+2026-07-14 10:31:08,786 | INFO | GET /datasets API called
+2026-07-14 10:31:08,786 | INFO | GET /datasets called
+2026-07-14 10:31:34,791 | INFO | GET /datasets API called
+2026-07-14 10:31:34,791 | INFO | GET /datasets called
+2026-07-14 10:31:46,868 | INFO | GET /datasets API called
+2026-07-14 10:31:46,868 | INFO | GET /datasets called
+2026-07-14 10:31:52,340 | INFO | GET /datasets API called
+2026-07-14 10:31:52,340 | INFO | GET /datasets called
+2026-07-14 10:31:52,358 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 10:31:52,823 | INFO | GET /datasets API called
+2026-07-14 10:31:52,825 | INFO | GET /datasets called
+2026-07-14 10:31:52,855 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 10:31:59,579 | INFO | GET /datasets API called
+2026-07-14 10:31:59,579 | INFO | GET /datasets called
+2026-07-14 10:31:59,612 | INFO | UPDATE VIEW COUNT : DS006
+2026-07-14 10:32:13,696 | INFO | GET /datasets API called
+2026-07-14 10:32:13,696 | INFO | GET /datasets called
+2026-07-14 10:32:13,727 | INFO | UPDATE VIEW COUNT : DS006
+2026-07-14 10:32:13,775 | INFO | UPDATE DOWNLOAD COUNT : DS006
+2026-07-14 10:32:16,381 | INFO | GET /datasets API called
+2026-07-14 10:32:16,381 | INFO | GET /datasets called
+2026-07-14 10:33:07,777 | INFO | GET Dataset : DS005
+2026-07-14 10:33:07,777 | INFO | GET dataset by ID : DS005
+2026-07-14 11:05:10,204 | INFO | SEARCH API called
+2026-07-14 11:05:10,208 | INFO | Searching datasets : education
+2026-07-14 11:05:31,440 | INFO | SEARCH API called
+2026-07-14 11:05:31,440 | INFO | Searching datasets : DS001
+2026-07-14 11:05:34,659 | INFO | SEARCH API called
+2026-07-14 11:05:34,659 | INFO | Searching datasets : DS001
+2026-07-14 11:05:43,487 | INFO | SEARCH API called
+2026-07-14 11:05:43,487 | INFO | Searching datasets : DS005
+2026-07-14 11:07:17,980 | INFO | SEARCH API called
+2026-07-14 11:07:17,981 | INFO | Searching datasets : DS005
+2026-07-14 11:07:20,041 | INFO | SEARCH API called
+2026-07-14 11:07:20,044 | INFO | Searching datasets : DS005
+2026-07-14 11:07:33,605 | INFO | SEARCH API called
+2026-07-14 11:07:33,605 | INFO | Searching datasets : DS003
+2026-07-14 11:07:34,816 | INFO | SEARCH API called
+2026-07-14 11:07:34,818 | INFO | Searching datasets : DS003
+2026-07-14 11:07:35,671 | INFO | SEARCH API called
+2026-07-14 11:07:35,671 | INFO | Searching datasets : DS003
+2026-07-14 11:10:07,133 | INFO | SEARCH API called
+2026-07-14 11:10:07,133 | INFO | Searching datasets : DS003
+2026-07-14 11:10:22,353 | INFO | GET /datasets API called
+2026-07-14 11:10:22,353 | INFO | GET /datasets called
+2026-07-14 11:10:22,373 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 11:19:23,530 | INFO | GET /datasets API called
+2026-07-14 11:19:23,531 | INFO | GET /datasets called
+2026-07-14 11:19:23,557 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 11:28:32,947 | INFO | GET /datasets API called
+2026-07-14 11:28:32,949 | INFO | GET /datasets called
+2026-07-14 11:28:35,860 | INFO | GET /datasets API called
+2026-07-14 11:28:35,860 | INFO | GET /datasets called
+2026-07-14 11:28:42,005 | INFO | GET /datasets API called
+2026-07-14 11:28:42,005 | INFO | GET /datasets called
+2026-07-14 11:29:49,501 | INFO | GET /datasets API called
+2026-07-14 11:29:49,501 | INFO | GET /datasets called
+2026-07-14 11:30:40,905 | INFO | GET /datasets API called
+2026-07-14 11:30:40,906 | INFO | GET /datasets called
+2026-07-14 11:30:41,164 | INFO | GET /datasets API called
+2026-07-14 11:30:41,166 | INFO | GET /datasets called
+2026-07-14 11:30:41,192 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 11:31:12,331 | INFO | GET /datasets API called
+2026-07-14 11:31:12,332 | INFO | GET /datasets called
+2026-07-14 11:31:12,358 | INFO | UPDATE VIEW COUNT : DS009
+2026-07-14 11:31:34,233 | INFO | GET /datasets API called
+2026-07-14 11:31:34,233 | INFO | GET /datasets called
+2026-07-14 11:31:34,261 | INFO | UPDATE VIEW COUNT : DS010
+2026-07-14 11:31:52,800 | INFO | GET /datasets API called
+2026-07-14 11:31:52,800 | INFO | GET /datasets called
+2026-07-14 11:41:20,259 | INFO | POST /datasets API called
+2026-07-14 11:41:20,261 | INFO | POST /datasets called
+2026-07-14 11:41:29,561 | INFO | GET /datasets API called
+2026-07-14 11:41:29,561 | INFO | GET /datasets called
+2026-07-14 11:41:49,228 | INFO | GET /datasets API called
+2026-07-14 11:41:49,228 | INFO | GET /datasets called
+2026-07-14 11:44:17,754 | INFO | GET /datasets API called
+2026-07-14 11:44:17,754 | INFO | GET /datasets called
+2026-07-14 11:54:47,432 | INFO | GET /datasets API called
+2026-07-14 11:54:47,432 | INFO | GET /datasets called
+2026-07-14 11:54:55,000 | INFO | GET /datasets API called
+2026-07-14 11:54:55,000 | INFO | GET /datasets called
+2026-07-14 11:58:06,049 | INFO | GET /datasets API called
+2026-07-14 11:58:06,049 | INFO | GET /datasets called
+2026-07-14 12:01:36,573 | INFO | GET /datasets API called
+2026-07-14 12:01:36,573 | INFO | GET /datasets called
+2026-07-14 12:06:04,764 | INFO | GET /datasets API called
+2026-07-14 12:06:04,765 | INFO | GET /datasets called
+2026-07-14 12:06:10,051 | INFO | GET /datasets API called
+2026-07-14 12:06:10,051 | INFO | GET /datasets called
+2026-07-14 12:06:10,076 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:06:40,621 | INFO | GET /datasets API called
+2026-07-14 12:06:40,621 | INFO | GET /datasets called
+2026-07-14 12:06:40,636 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:07:35,296 | INFO | GET Dataset : DS011
+2026-07-14 12:07:35,296 | INFO | GET dataset by ID : DS011
+2026-07-14 12:15:28,321 | INFO | GET /datasets API called
+2026-07-14 12:15:28,322 | INFO | GET /datasets called
+2026-07-14 12:15:28,342 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:18:17,795 | INFO | GET /datasets API called
+2026-07-14 12:18:17,795 | INFO | GET /datasets called
+2026-07-14 12:18:21,492 | INFO | GET /datasets API called
+2026-07-14 12:18:21,492 | INFO | GET /datasets called
+2026-07-14 12:18:26,517 | INFO | GET /datasets API called
+2026-07-14 12:18:26,517 | INFO | GET /datasets called
+2026-07-14 12:18:26,533 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:23:59,601 | INFO | POST /datasets API called
+2026-07-14 12:23:59,603 | INFO | POST /datasets called
+2026-07-14 12:24:07,022 | INFO | GET /datasets API called
+2026-07-14 12:24:07,022 | INFO | GET /datasets called
+2026-07-14 12:24:15,465 | INFO | GET /datasets API called
+2026-07-14 12:24:15,466 | INFO | GET /datasets called
+2026-07-14 12:24:15,483 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:24:15,707 | INFO | GET /datasets API called
+2026-07-14 12:24:15,707 | INFO | GET /datasets called
+2026-07-14 12:24:15,728 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:24:16,789 | INFO | GET /datasets API called
+2026-07-14 12:24:16,789 | INFO | GET /datasets called
+2026-07-14 12:29:21,767 | INFO | GET /datasets API called
+2026-07-14 12:29:21,767 | INFO | GET /datasets called
+2026-07-14 12:33:27,522 | INFO | GET /datasets API called
+2026-07-14 12:33:27,523 | INFO | GET /datasets called
+2026-07-14 12:33:30,552 | INFO | GET /datasets API called
+2026-07-14 12:33:30,552 | INFO | GET /datasets called
+2026-07-14 12:33:36,203 | INFO | GET /datasets API called
+2026-07-14 12:33:36,203 | INFO | GET /datasets called
+2026-07-14 12:33:36,223 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:33:39,087 | INFO | GET /datasets API called
+2026-07-14 12:33:39,087 | INFO | GET /datasets called
+2026-07-14 12:33:57,208 | INFO | GET /datasets API called
+2026-07-14 12:33:57,208 | INFO | GET /datasets called
+2026-07-14 12:33:57,230 | INFO | UPDATE VIEW COUNT : DS001
+2026-07-14 12:40:07,131 | INFO | GET Dataset : DS006
+2026-07-14 12:40:07,131 | INFO | GET dataset by ID : DS006
+2026-07-14 12:40:15,779 | INFO | GET Dataset : DS012
+2026-07-14 12:40:15,779 | INFO | GET dataset by ID : DS012
+2026-07-14 12:40:35,458 | INFO | PUT Dataset : DS012
+2026-07-14 12:40:35,458 | INFO | PUT dataset : DS012
+2026-07-14 12:40:35,479 | INFO | GET Dataset : DS012
+2026-07-14 12:40:35,479 | INFO | GET dataset by ID : DS012
+2026-07-14 12:40:50,625 | INFO | GET /datasets API called
+2026-07-14 12:40:50,627 | INFO | GET /datasets called
+2026-07-14 12:50:29,591 | INFO | GET /datasets API called
+2026-07-14 12:50:29,592 | INFO | GET /datasets called
+2026-07-14 12:52:31,465 | INFO | GET /datasets API called
+2026-07-14 12:52:31,466 | INFO | GET /datasets called
+2026-07-14 12:52:48,374 | INFO | POST /datasets API called
+2026-07-14 12:58:05,166 | INFO | GET /datasets API called
+2026-07-14 12:58:05,166 | INFO | GET /datasets called

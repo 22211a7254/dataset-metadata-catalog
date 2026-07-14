@@ -1,6 +1,6 @@
 from db import get_db_connection
 from logger import api_logger, database_logger, error_logger
-
+from datetime import datetime
 
 # ==========================
 # GET ALL DATASETS
@@ -76,6 +76,13 @@ def add_dataset(data):
 
     try:
         api_logger.info("POST /datasets called")
+        print("Before:", data.get("Last Updated"))
+
+        # Automatically update Last Updated
+        data["Last Updated"] = datetime.now().strftime(
+            "%d-%m-%Y %I:%M:%S %p"
+        )
+        print("After:", data["Last Updated"])
 
         connection = get_db_connection()
         cursor = connection.cursor()
@@ -103,8 +110,7 @@ def add_dataset(data):
     finally:
         if connection:
             connection.close()
-
-
+            
 # ==========================
 # UPDATE DATASET
 # ==========================
@@ -114,6 +120,11 @@ def update_dataset(dataset_id, data):
 
     try:
         api_logger.info(f"PUT dataset : {dataset_id}")
+
+        # Automatically update Last Updated
+        data["Last Updated"] = datetime.now().strftime(
+            "%d-%m-%Y %I:%M:%S %p"
+        )
 
         connection = get_db_connection()
         cursor = connection.cursor()
@@ -146,6 +157,7 @@ def update_dataset(dataset_id, data):
     finally:
         if connection:
             connection.close()
+
 
 
 # ==========================
@@ -197,18 +209,25 @@ def search_dataset(keyword):
         query = '''
         SELECT * FROM datasets
         WHERE
-        "Dataset Title" LIKE ?
-        OR Publisher LIKE ?
-        OR Sector LIKE ?
-        OR Keywords LIKE ?
+"Dataset ID" LIKE ?
+OR "Dataset Title" LIKE ?
+OR Publisher LIKE ?
+OR Sector LIKE ?
+OR Keywords LIKE ?
         '''
 
         search = f"%{keyword}%"
 
         cursor.execute(
-            query,
-            (search, search, search, search)
-        )
+    query,
+    (
+        search,
+        search,
+        search,
+        search,
+        search
+    )
+)
 
         rows = cursor.fetchall()
 
